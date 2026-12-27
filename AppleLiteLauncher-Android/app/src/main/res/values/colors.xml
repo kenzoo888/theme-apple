@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="apple_white">#FFFFFF</color>
+    <color name="apple_white_soft">#E6FFFFFF</color>
+    <color name="apple_glass_dock">#4DFFFFFF</color>
+    <color name="apple_glass_card">#3D1C1C1E</color>
+    <color name="apple_glass_search">#38FFFFFF</color>
+    <color name="apple_glass_stroke">#4DFFFFFF</color>
+    <color name="apple_pill_bg">#66000000</color>
+    <color name="apple_blue">#0A84FF</color>
+    <color name="apple_text_shadow">#73000000</color>
+    <color name="apple_control_bg">#CC1C1C1E</color>
+    <color name="apple_control_tile">#33FFFFFF</color>
+    <color name="apple_divider">#26FFFFFF</color>
+</resources>

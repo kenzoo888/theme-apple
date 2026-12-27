@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Apple Lite</string>
+    <string name="search_hint">Cari aplikasi...</string>
+    <string name="widget_battery_label">Baterai</string>
+    <string name="widget_greeting">Halo</string>
+    <string name="control_center_title">Control Center</string>
+    <string name="close_label">Tutup</string>
+</resources>
